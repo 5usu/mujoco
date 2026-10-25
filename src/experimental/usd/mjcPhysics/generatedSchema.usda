@@ -576,7 +576,7 @@ class "MjcMeshCollisionAPI" (
     uniform token mjc:inertia = "legacy" (
         allowedTokens = ["legacy", "convex", "exact", "shell"]
         customData = {
-            string userDocBrief = "DEPRECATED: Use NewtonMassAPI's newton:massModel or UsdPhysics's physics:approximation instead."
+            string userDocBrief = "The legacy and exact modes are supported and have no equivalent in NewtonMassAPI or UsdPhysics."
         }
         displayName = "Inertia"
     )
